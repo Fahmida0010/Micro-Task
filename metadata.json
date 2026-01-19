@@ -1,0 +1,8 @@
+{
+  "name": "MicroTasker Pro",
+  "description": "A high-performance micro-tasking and earning platform designed to connect workers with small digital tasks for quick earnings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
